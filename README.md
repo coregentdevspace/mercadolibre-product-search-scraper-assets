@@ -1,0 +1,1 @@
+# mercadolibre-product-search-scraper-assets
